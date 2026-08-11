@@ -1,6 +1,5 @@
 export default function capturar() {
     const secoes = document.querySelectorAll('.conteudo-secao');
-
     const opcoes = {
         root: null,
         rootMargin: '-30% 0px -30% 0px', 
